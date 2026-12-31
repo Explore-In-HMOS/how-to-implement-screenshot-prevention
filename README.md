@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/how-to-implement-screenshot-prevention/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # How To Implement Screenshot Prevention
 This codelab(how-to-implement-screenshot-prevention) shows how to protect sensitive screens on HarmonyOS smart wearables with 'setWindowPrivacyMode'. The demo app lets you enable or disable privacy mode on the app window, reads the actual window state back with 'getWindowProperties()' When protection is on, system screenshots and screen recordings of the window come out black.
